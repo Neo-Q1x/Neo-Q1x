@@ -28,12 +28,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-dark.svg" alt="GitHub activity · 1 commits, 0 pull requests, 0 issues, 0 stars, 1 repos, 0 followers" width="49%">
+  <img src="profile/cards/stats-dark.svg" alt="GitHub activity · 0 commits, 0 pull requests, 0 issues, 0 stars, 1 repos, 0 followers" width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-dark.svg" alt="Code by language · Configured mix · Python 44% · Kotlin 23% · JavaScript 18% · HTML/CSS 15%" width="49%">
+  <img src="profile/cards/languages-dark.svg" alt="Code by language · JavaScript 88% · HTML 12%" width="49%">
 </picture>
 </p>
 
