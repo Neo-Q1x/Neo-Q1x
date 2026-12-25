@@ -33,7 +33,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-dark.svg" alt="Code by language · Configured mix · Python 52% · JavaScript 22% · HTML/CSS 16% · Java 10%" width="49%">
+  <img src="profile/cards/languages-dark.svg" alt="Code by language · Configured mix · Python 69% · HTML/CSS 21% · Java 10%" width="49%">
 </picture>
 </p>
 
