@@ -1,0 +1,44 @@
+{
+  "username": "Neo-Q1x",
+  "name": "NEO",
+  "role": "Student & Builder",
+  "location": "",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": null
+  },
+  "about": [
+    { "message": "Working on LumiShift (Android wallpaper app)" },
+    { "message": "Learning AI/ML and messing with Python automation" },
+    { "message": "Tweaking desktop & streaming setups" },
+    { "message": "Gaming & content creation" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "Android", "icon": "android" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Selenium", "icon": "selenium" },
+    { "name": "Streamlit", "icon": "streamlit" },
+    { "name": "AutoHotkey", "icon": "autohotkey" },
+    { "name": "OBS Studio", "icon": "obsstudio" }
+  ],
+  "languageFallback": [
+    { "name": "Python", "percent": 44 },
+    { "name": "Kotlin", "percent": 23 },
+    { "name": "JavaScript", "percent": 18 },
+    { "name": "HTML/CSS", "percent": 15 }
+  ],
+  "projects": [
+    {
+      "name": "LumiShift",
+      "private": true,
+      "description": "An Android wallpaper app.",
+      "language": "",
+      "tags": ["Android", "Wallpapers"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/Neo-Q1x" }
+  ]
+}

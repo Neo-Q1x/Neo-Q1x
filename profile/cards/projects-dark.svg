@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="79" viewBox="0 0 1280 79" role="img" aria-labelledby="title">
+<title id="title">Projects</title>
+<style>
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAR0ABAAAAAACJwAAAQaAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAXBEICoVohHELGAABNgIkAywEIAWESgcgDAcb+QbIngV2o3MZyUiCJbgM/rNI1jwsHv5/Lb3vD5zdmQKDq6oiAkk2pFoWqq4eWSgkG11wSfqHXv07yDkpy+x6ZpOFdHdZOLf6qEFND1WqfkdWUOfyYHb7rSoxcUNIbvAs6n+AfNjzfzm9MflAZmOJRBlHc9ta+KkDaU2gSRBFbV3A6dZeFmYR5xIwZgE7A3198nYiAr0ASRJyodQUApVR+pUsWqKzQbUc/q+DQGWKCaXg0dZTi4UMNAJlc562xX8F6bxuA1bGs2MPZkhAoskxDH/xigUAXlinkK30vCLrilnjoOT6/0Sakj5gnAohNCQMUopJSs8djRVKgOOnF1MlTcIg5TIhRT+AQIIo4i/xirQNICHDIGUCg5RbBvTRkJTWIYUlUAr/1ylDuVf8v+mC80474VjBiYTo/LC+oAZDgF7oJGYCvd6BC+n/OpPEIdG7OWZEbeOAPp2z2+rrivrC/aCF76sqZXkmovVJ7P7zbz5GOD51TNtce35X5yctS46csXWkMpD/QK9W2kd6do4sPE+2bi7pOUlkVfTOW1iRLSu5twAT75xUUtTqTa1dSao2TxrBjqk7NWqX85HGcRTdga37UTpdaqvzFs+YfeuhqrduWcpVu5B7qFJLqp08f7+ktdddqNBitg+/lsYw3pKU4JNRTLllZMsWHkHw+ATO2wJzm7IjTM4CfpDgBCNMGbkxWuo+hd5kcVd4h3irXNZNNFXqPheF2ab0EBsLSg7iWCCJSGVk4dgBfMmGip8KaAepZJ38nGVAOiIS4gK+CBf3/AMbb4d2cz9yL346qC8nz+UiMNuQHWRhQXw/gQVIloxRChD7cSz4A6QB7l3+fsEdLuehYD//ERyZEov3IhK33qN3RVLBcapfeAXDrgq80N0QbhtnEuKUoHl6ltE1jDy4rah19rYsU+mWLIsTjoihEj/FfTw5Qbs8Mugvqup8vRyr1MaIMwKxlVazevrk0skzqTNvD7yd5nOPL8Fsx+jRIeToqHWmyNBRSFNUoFRtUw2b/uviedZHIM3LyReoPdgk+ledZZ3w7e2N04BvX1//vnB9PLmy7yglEPxzobQNUGvdfZRw3HXd7fFhG25otZX9kfidGMAvgdo1NNxBOc92mYTaeWQib+KJ5LksjPJTlvTxVZaZ77wsN0tOVhjBJZZmQHWCXibABT4E7otX31o/tdiAkrYoQ61gUUocSS8sJK4ozSksLiqmQCOsgJCzKC4jT4+SQZlnERZVlLIoxyEsJy+OkoFgQjExMMYHEVkPUjrCLZTHRRCuXl6qfcViKcqyzXJnBAgmuh9F2GpQuJ49R01yMUgII8dGccUYxFByJM/UnGsVLMsToKGJisPnFS1BkShptBV6pZ03P62MY9z/MCYQpA/k/7aVXwIA) format('woff2');unicode-range:U+50,U+63,U+65,U+6a,U+6f,U+72,U+73,U+74;font-weight:500}
+svg{--cycle:7.80s}text{font-family:JetBrains,monospace}
+
+.motion{transform-box:fill-box;transform-origin:center;animation:pop var(--cycle) both infinite;animation-delay:var(--delay)}
+.fade{animation-name:fade}.drop{animation-name:drop}.flip{animation-name:flip}.branch{animation-name:branch}
+.noise{animation-name:noise}.sweep{opacity:0;animation-name:sweep}
+.portrait-cover{opacity:0;animation-name:portrait-cover}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}7%,86%{opacity:1;transform:none}90%,100%{opacity:0;transform:scale(.82)}}
+@keyframes fade{0%{opacity:0}7%,86%{opacity:1}90%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-22px)}8%,86%{opacity:1;transform:none}90%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(.08)}9%,86%{opacity:1;transform:none}90%,100%{opacity:0;transform:scaleX(.08)}}
+@keyframes branch{0%{opacity:0;transform:scaleY(0)}11%,86%{opacity:1;transform:none}90%,100%{opacity:0}}
+.branch{transform-origin:top}
+@keyframes noise{0%,5%{opacity:.8}25%,85%{opacity:0}92%,100%{opacity:.8}}
+@keyframes sweep{0%,28%{opacity:0;transform:translateX(-140px)}31%{opacity:.75}49%{opacity:.75}52%,100%{opacity:0;transform:translateX(var(--travel))}}
+@keyframes portrait-cover{0%{opacity:1}6%,86%{opacity:0}93%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.motion{animation:none}.noise,.sweep{opacity:0}}
+
+</style>
+<rect x="1" y="1" width="1278" height="77" rx="24" fill="#110c1c" stroke="#2e2345" stroke-width="2"/>
+<g class="motion pop" style="--delay:65ms"><rect x="36" y="33" width="10" height="10" rx="2" fill="#382052" /><rect x="50" y="33" width="10" height="10" rx="2" fill="#63328D" /><rect x="64" y="33" width="10" height="10" rx="2" fill="#a855f7" /><rect x="78" y="33" width="10" height="10" rx="2" fill="#d8b4fe" /></g><text x="108" y="50" font-size="34" font-weight="700" fill="#f3f0fa" text-anchor="start" letter-spacing="0">Projects</text>
+</svg>

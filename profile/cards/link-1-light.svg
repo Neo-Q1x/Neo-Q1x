@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="92" viewBox="0 0 296 92" role="img" aria-labelledby="title">
+<title id="title">GitHub</title>
+<style>
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,d09GMgABAAAAAAPQABAAAAAAB9gAAAN1AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwATBEICoN8gygLFgABNgIkAygEIAWESgcgDAcbVAbInoNx41zi4tRbLUQ5lDjll89Ti4fv1+Q9922SSXY/IElABQAKgCUrIAfkvgIAoYhb16km1+leremGWEbmQlhC/L/Q4zVAwnWqkF0VaWDXqUWh2v9l/oUj3+f/3um/f4uO2QDvRBlHc2ocrm1tCyiDObBHCSWYffEAA7CGsQtcArFAE0AIdSEAESaR60IimTCpfxzUKlCCFmWoVlL70WYqLYIRsWBeHwItJcGI/ti8DfOgXgGVrHXLNUmUH1fSkvhHlXQ0LQGmh6djqdJoBokGyzdcnDYOwCuTZbL//v+ITxRDeoDkyu9fSP3SH3pQnLSc0AZSff7JfeviaQk27KZ4SXOhDblMSNECIJAgqvEP8Ya0BCAhQxsygTbkRgK5uiSZgsbIlDAZjZEulU/Ki/Ko3BIACFHSHOSgDVDHaVxDB6ANACGkkigJIfo0MTfTtm6lp45+fY7s4JcvxbFPn+QH3+dH30oH3hXHPkTkUTjw8WNRLVKRFZU8y9OKo18xMIe8WlhQDDg4JKk9tahrZCAkAlrzaJoKTYNJsLBDIU8HisIKni2mD0WNHzetPUoOvsxefA4HnhVp2leXVi63tLdWLsHL7e24rHKxla+5q6r6qO6o/mQDD9Wjq0v/3LY0BaoHYOI7H/oK8f7bd391w2hjwuzelriZ4f74E+n+jvGW4d62MUyWj5ZWkdxCxX3teu19RdlV9Xr1Fcxd+UJf0i3fb2nx6WMjPd59+uwRf+F75be3pmqX5mvgPUk8y8/WnJaVX9XIjTibBP8R+7YFbdvhp8iyDakfBWoaLcyzWpgL0pDMqL8SSMMr7m4vdUumsf/Ws+xP+PH+6iF4/vvbv8ZwpunsD9QkEPzMQlrSIr7DEhJWMi8nZ00MYwLjniMosXkU+F0gd0bdPTXBIpRJKByViUoDz6KSaqGLfy1p5ruWGetUqxgiqVV1Mq3WDBJyC5rohSrXDs25PHJxv9c8hIAi6pFG4TGwARFhjAzBlAhGTFxar4i0VkkUhihlACEigkZFxGTwKEmTIpJSGIQIKRVSqkTJ+Dzi3lB8xEqp06tV3erjudlXHG5DrChInrGMlCp2i8h4CZE59rxrWBLBisBjv5YWGWlxRFIK4hGXlrYipVaRIjGMtLgMWghGCIpWWLTovCUvGcu/MqVAaH0U5W7JTwAAAA==) format('woff2');unicode-range:U+47,U+48,U+62,U+69,U+74,U+75;font-weight:500}
+svg{--cycle:6.50s}text{font-family:JetBrains,monospace}
+
+.motion{transform-box:fill-box;transform-origin:center;animation:pop var(--cycle) both infinite;animation-delay:var(--delay)}
+.fade{animation-name:fade}.drop{animation-name:drop}.flip{animation-name:flip}.branch{animation-name:branch}
+.noise{animation-name:noise}.sweep{opacity:0;animation-name:sweep}
+.portrait-cover{opacity:0;animation-name:portrait-cover}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}7%,86%{opacity:1;transform:none}90%,100%{opacity:0;transform:scale(.82)}}
+@keyframes fade{0%{opacity:0}7%,86%{opacity:1}90%,100%{opacity:0}}
+@keyframes drop{0%{opacity:0;transform:translateY(-22px)}8%,86%{opacity:1;transform:none}90%,100%{opacity:0}}
+@keyframes flip{0%{opacity:0;transform:scaleX(.08)}9%,86%{opacity:1;transform:none}90%,100%{opacity:0;transform:scaleX(.08)}}
+@keyframes branch{0%{opacity:0;transform:scaleY(0)}11%,86%{opacity:1;transform:none}90%,100%{opacity:0}}
+.branch{transform-origin:top}
+@keyframes noise{0%,5%{opacity:.8}25%,85%{opacity:0}92%,100%{opacity:.8}}
+@keyframes sweep{0%,28%{opacity:0;transform:translateX(-140px)}31%{opacity:.75}49%{opacity:.75}52%,100%{opacity:0;transform:translateX(var(--travel))}}
+@keyframes portrait-cover{0%{opacity:1}6%,86%{opacity:0}93%,100%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.motion{animation:none}.noise,.sweep{opacity:0}}
+
+</style>
+<rect x="1" y="1" width="294" height="90" rx="24" fill="#F9F5FF" stroke="#DED1F1" stroke-width="2"/>
+<g class="motion flip" style="--delay:78ms"><g transform="translate(23 31) scale(1.2083333333333333)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#6F399F" /></g></g><text x="72" y="56" font-size="23" font-weight="700" fill="#281B3D" text-anchor="start" letter-spacing="0">GitHub</text><path d="M251 55l19-19m-12 0h12v12" fill="none" stroke="#6F399F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
