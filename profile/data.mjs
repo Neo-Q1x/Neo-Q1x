@@ -3,6 +3,9 @@ import { readFile } from 'node:fs/promises';
 const DAY = 86400000;
 const timestamp = date => Date.parse(date + 'T00:00:00Z');
 
+export const isProfileRepository = (fullName, username) =>
+  fullName.toLowerCase() === `${username}/${username}`.toLowerCase();
+
 export async function loadData(username) {
   try {
     const data = JSON.parse(await readFile(new URL('data/github.json', import.meta.url), 'utf8'));

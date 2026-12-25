@@ -1,4 +1,5 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
+import { isProfileRepository } from './data.mjs';
 import { fetchPublicData } from './public-data.mjs';
 
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
@@ -30,7 +31,7 @@ async function fetchGraphQL() {
     totalCount
     pageInfo { hasNextPage endCursor }
     nodes {
-      id stargazerCount isFork
+      id nameWithOwner stargazerCount isFork
       languages(first: 25, orderBy: { field: SIZE, direction: DESC }) {
         edges { size node { name color } }
         pageInfo { hasNextPage endCursor }
@@ -88,7 +89,7 @@ async function fetchGraphQL() {
   for (;;) {
     for (const repo of page.nodes) {
       stars += repo.stargazerCount;
-      if (!repo.isFork) await collectLanguages(repo);
+      if (!repo.isFork && !isProfileRepository(repo.nameWithOwner, username)) await collectLanguages(repo);
     }
     if (!page.pageInfo.hasNextPage) break;
     const next = await graphql(`

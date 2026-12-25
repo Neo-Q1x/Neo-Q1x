@@ -1,3 +1,5 @@
+import { isProfileRepository } from './data.mjs';
+
 const API = 'https://api.github.com';
 const WEB = 'https://github.com';
 
@@ -49,11 +51,11 @@ async function listPublicRepos(username) {
   }
 }
 
-async function publicLanguages(repos) {
+async function publicLanguages(repos, username) {
   const totals = new Map();
   for (const repo of repos) {
     // A null primary language means GitHub detected no languages in the repository.
-    if (repo.private || repo.fork || !repo.language) continue;
+    if (repo.private || repo.fork || !repo.language || isProfileRepository(repo.full_name, username)) continue;
     const bytes = await api(`/repos/${repo.full_name}/languages`);
     for (const [name, size] of Object.entries(bytes)) totals.set(name, (totals.get(name) ?? 0) + size);
   }
@@ -123,7 +125,7 @@ export async function fetchPublicData(username, from, to) {
     available('Issues', () => searchCount('/search/issues', `${actor} is:issue created:${range}`)),
     available('Contribution calendar', () => publicCalendar(username))
   ]);
-  const languages = repos && await available('Languages', () => publicLanguages(repos));
+  const languages = repos && await available('Languages', () => publicLanguages(repos, username));
   return {
     username,
     stats: {
