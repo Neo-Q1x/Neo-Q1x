@@ -24,10 +24,10 @@
     { "name": "OBS Studio", "icon": "obsstudio" }
   ],
   "languageFallback": [
-    { "name": "Python", "percent": 44 },
-    { "name": "Kotlin", "percent": 23 },
-    { "name": "JavaScript", "percent": 18 },
-    { "name": "HTML/CSS", "percent": 15 }
+    { "name": "Python", "percent": 52 },
+    { "name": "JavaScript", "percent": 22 },
+    { "name": "HTML/CSS", "percent": 16 },
+    { "name": "Java", "percent": 10 }
   ],
   "projects": [
     {
